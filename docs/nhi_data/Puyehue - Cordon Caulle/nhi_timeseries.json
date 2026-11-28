@@ -1,5 +1,22 @@
 [
   {
+    "pixeles_validos": 159995,
+    "pixeles_calientes": 0,
+    "fraccion_caliente": 0.0,
+    "max_nhiswir": 0.0,
+    "max_nhiswnir": 0.0,
+    "swir2_total": 0.0,
+    "thresh_swir": 0.168318,
+    "thresh_swnir": 0.391575,
+    "bg_median_swir": -0.109058,
+    "bg_std_swir": 0.092459,
+    "alerta": false,
+    "fecha": "2026-11-27",
+    "satelite": "Sentinel-2A",
+    "cloud_cover": 12.212324,
+    "sensor": "Sentinel-2"
+  },
+  {
     "pixeles_validos": 160000,
     "pixeles_calientes": 0,
     "fraccion_caliente": 0.0,
