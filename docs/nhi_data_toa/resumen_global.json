@@ -194,7 +194,7 @@
   "Nevados de Chillan": {
     "nivel": "rojo",
     "alertas_7d": 4,
-    "alertas_30d": 10,
+    "alertas_30d": 9,
     "max_area_m2": 13200.0,
     "ultima_fecha": "2026-11-28",
     "total_observaciones": 102,
