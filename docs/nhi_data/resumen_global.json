@@ -49,7 +49,7 @@
     "alertas_30d": 0,
     "max_pixeles_calientes": 310,
     "ultima_fecha_analizada": "2026-11-28",
-    "total_observaciones": 82,
+    "total_observaciones": 83,
     "zona": "Norte",
     "lat": -20.73329,
     "lon": -68.56041
@@ -111,7 +111,7 @@
   },
   "Tinguiririca": {
     "nivel": "rojo",
-    "alertas_7d": 3,
+    "alertas_7d": 2,
     "alertas_30d": 5,
     "max_pixeles_calientes": 167,
     "ultima_fecha_analizada": "2026-11-28",
@@ -154,8 +154,8 @@
     "lon": -70.84533
   },
   "Laguna del Maule": {
-    "nivel": "rojo",
-    "alertas_7d": 1,
+    "nivel": "amarillo",
+    "alertas_7d": 0,
     "alertas_30d": 4,
     "max_pixeles_calientes": 121,
     "ultima_fecha_analizada": "2026-11-28",
@@ -177,8 +177,8 @@
   },
   "Nevados de Chillan": {
     "nivel": "rojo",
-    "alertas_7d": 4,
-    "alertas_30d": 12,
+    "alertas_7d": 3,
+    "alertas_30d": 11,
     "max_pixeles_calientes": 259,
     "ultima_fecha_analizada": "2026-11-28",
     "total_observaciones": 113,
@@ -275,9 +275,9 @@
     "lon": -71.70337
   },
   "Lanin": {
-    "nivel": "amarillo",
+    "nivel": "verde",
     "alertas_7d": 0,
-    "alertas_30d": 1,
+    "alertas_30d": 0,
     "max_pixeles_calientes": 1,
     "ultima_fecha_analizada": "2026-11-28",
     "total_observaciones": 105,
