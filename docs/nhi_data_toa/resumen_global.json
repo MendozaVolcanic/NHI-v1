@@ -193,7 +193,7 @@
   },
   "Nevados de Chillan": {
     "nivel": "rojo",
-    "alertas_7d": 3,
+    "alertas_7d": 2,
     "alertas_30d": 8,
     "max_area_m2": 13200.0,
     "ultima_fecha": "2026-11-30",
@@ -277,7 +277,7 @@
   },
   "Villarrica": {
     "nivel": "rojo",
-    "alertas_7d": 3,
+    "alertas_7d": 2,
     "alertas_30d": 4,
     "max_area_m2": 3600.0,
     "ultima_fecha": "2026-11-30",
