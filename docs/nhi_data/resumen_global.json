@@ -68,7 +68,7 @@
   "San Pedro": {
     "nivel": "amarillo",
     "alertas_7d": 0,
-    "alertas_30d": 3,
+    "alertas_30d": 2,
     "max_pixeles_calientes": 347,
     "ultima_fecha_analizada": "2026-11-28",
     "total_observaciones": 90,
@@ -77,9 +77,9 @@
     "lon": -68.40706
   },
   "Lascar": {
-    "nivel": "amarillo",
+    "nivel": "verde",
     "alertas_7d": 0,
-    "alertas_30d": 1,
+    "alertas_30d": 0,
     "max_pixeles_calientes": 134,
     "ultima_fecha_analizada": "2026-11-28",
     "total_observaciones": 89,
@@ -111,7 +111,7 @@
   },
   "Tinguiririca": {
     "nivel": "rojo",
-    "alertas_7d": 2,
+    "alertas_7d": 1,
     "alertas_30d": 5,
     "max_pixeles_calientes": 167,
     "ultima_fecha_analizada": "2026-11-30",
@@ -177,8 +177,8 @@
   },
   "Nevados de Chillan": {
     "nivel": "rojo",
-    "alertas_7d": 3,
-    "alertas_30d": 11,
+    "alertas_7d": 2,
+    "alertas_30d": 10,
     "max_pixeles_calientes": 259,
     "ultima_fecha_analizada": "2026-11-30",
     "total_observaciones": 114,
@@ -189,7 +189,7 @@
   "Antuco": {
     "nivel": "amarillo",
     "alertas_7d": 0,
-    "alertas_30d": 5,
+    "alertas_30d": 4,
     "max_pixeles_calientes": 293,
     "ultima_fecha_analizada": "2026-11-30",
     "total_observaciones": 122,
@@ -232,8 +232,8 @@
   },
   "Llaima": {
     "nivel": "rojo",
-    "alertas_7d": 3,
-    "alertas_30d": 4,
+    "alertas_7d": 2,
+    "alertas_30d": 3,
     "max_pixeles_calientes": 756,
     "ultima_fecha_analizada": "2026-11-30",
     "total_observaciones": 102,
@@ -254,7 +254,7 @@
   },
   "Villarrica": {
     "nivel": "rojo",
-    "alertas_7d": 4,
+    "alertas_7d": 3,
     "alertas_30d": 6,
     "max_pixeles_calientes": 780,
     "ultima_fecha_analizada": "2026-11-30",
