@@ -110,8 +110,8 @@
     "lon": -69.89732
   },
   "Tinguiririca": {
-    "nivel": "rojo",
-    "alertas_7d": 1,
+    "nivel": "amarillo",
+    "alertas_7d": 0,
     "alertas_30d": 5,
     "max_pixeles_calientes": 167,
     "ultima_fecha_analizada": "2026-12-03",
@@ -177,7 +177,7 @@
   },
   "Nevados de Chillan": {
     "nivel": "rojo",
-    "alertas_7d": 3,
+    "alertas_7d": 2,
     "alertas_30d": 11,
     "max_pixeles_calientes": 259,
     "ultima_fecha_analizada": "2026-12-03",
@@ -254,7 +254,7 @@
   },
   "Villarrica": {
     "nivel": "rojo",
-    "alertas_7d": 3,
+    "alertas_7d": 2,
     "alertas_30d": 6,
     "max_pixeles_calientes": 780,
     "ultima_fecha_analizada": "2026-12-03",
@@ -375,7 +375,7 @@
   },
   "Huequi": {
     "nivel": "rojo",
-    "alertas_7d": 3,
+    "alertas_7d": 2,
     "alertas_30d": 7,
     "max_pixeles_calientes": 114,
     "ultima_fecha_analizada": "2026-12-03",
