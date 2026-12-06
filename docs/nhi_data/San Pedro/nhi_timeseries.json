@@ -1,5 +1,23 @@
 [
   {
+    "pixeles_validos": 158490,
+    "pixeles_calientes": 6,
+    "fraccion_caliente": 3.8e-05,
+    "max_nhiswir": 0.068073,
+    "max_nhiswnir": 0.024094,
+    "swir2_total": 0.457,
+    "thresh_swir": 0.04815,
+    "thresh_swnir": 0.166385,
+    "bg_median_swir": -0.057565,
+    "bg_std_swir": 0.035238,
+    "alerta": true,
+    "fecha": "2026-12-04",
+    "satelite": "landsat-9",
+    "cloud_cover": 8.63,
+    "sensor": "Landsat",
+    "hotspot_image": "2026-12-04_ls_hotspot.png"
+  },
+  {
     "pixeles_validos": 160000,
     "pixeles_calientes": 0,
     "fraccion_caliente": 0.0,

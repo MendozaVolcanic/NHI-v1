@@ -1,5 +1,22 @@
 [
   {
+    "pixeles_validos": 154814,
+    "pixeles_calientes": 0,
+    "fraccion_caliente": 0.0,
+    "max_nhiswir": 0.0,
+    "max_nhiswnir": 0.0,
+    "swir2_total": 0.0,
+    "thresh_swir": -0.005029,
+    "thresh_swnir": 0.123872,
+    "bg_median_swir": -0.096631,
+    "bg_std_swir": 0.030534,
+    "alerta": false,
+    "fecha": "2026-12-04",
+    "satelite": "landsat-9",
+    "cloud_cover": 8.63,
+    "sensor": "Landsat"
+  },
+  {
     "pixeles_validos": 160000,
     "pixeles_calientes": 0,
     "fraccion_caliente": 0.0,
