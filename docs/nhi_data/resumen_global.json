@@ -4,19 +4,19 @@
     "alertas_7d": 0,
     "alertas_30d": 2,
     "max_pixeles_calientes": 109,
-    "ultima_fecha_analizada": "2026-12-03",
-    "total_observaciones": 89,
+    "ultima_fecha_analizada": "2026-12-06",
+    "total_observaciones": 90,
     "zona": "Norte",
     "lat": -18.10922,
     "lon": -69.50584
   },
   "Parinacota": {
-    "nivel": "amarillo",
-    "alertas_7d": 0,
-    "alertas_30d": 5,
+    "nivel": "rojo",
+    "alertas_7d": 1,
+    "alertas_30d": 6,
     "max_pixeles_calientes": 614,
-    "ultima_fecha_analizada": "2026-12-03",
-    "total_observaciones": 92,
+    "ultima_fecha_analizada": "2026-12-06",
+    "total_observaciones": 93,
     "zona": "Norte",
     "lat": -18.17126,
     "lon": -69.14534
@@ -26,8 +26,8 @@
     "alertas_7d": 0,
     "alertas_30d": 1,
     "max_pixeles_calientes": 12,
-    "ultima_fecha_analizada": "2026-12-01",
-    "total_observaciones": 84,
+    "ultima_fecha_analizada": "2026-12-06",
+    "total_observaciones": 85,
     "zona": "Norte",
     "lat": -18.42781,
     "lon": -69.085
@@ -35,10 +35,10 @@
   "Isluga": {
     "nivel": "amarillo",
     "alertas_7d": 0,
-    "alertas_30d": 4,
+    "alertas_30d": 3,
     "max_pixeles_calientes": 321,
-    "ultima_fecha_analizada": "2026-12-01",
-    "total_observaciones": 132,
+    "ultima_fecha_analizada": "2026-12-06",
+    "total_observaciones": 133,
     "zona": "Norte",
     "lat": -19.16737,
     "lon": -68.82225
@@ -112,7 +112,7 @@
   "Tinguiririca": {
     "nivel": "amarillo",
     "alertas_7d": 0,
-    "alertas_30d": 5,
+    "alertas_30d": 4,
     "max_pixeles_calientes": 167,
     "ultima_fecha_analizada": "2026-12-05",
     "total_observaciones": 131,
@@ -134,7 +134,7 @@
   "Descabezado Grande": {
     "nivel": "amarillo",
     "alertas_7d": 0,
-    "alertas_30d": 2,
+    "alertas_30d": 1,
     "max_pixeles_calientes": 206,
     "ultima_fecha_analizada": "2026-12-05",
     "total_observaciones": 135,
@@ -178,7 +178,7 @@
   "Nevados de Chillan": {
     "nivel": "rojo",
     "alertas_7d": 1,
-    "alertas_30d": 10,
+    "alertas_30d": 9,
     "max_pixeles_calientes": 259,
     "ultima_fecha_analizada": "2026-12-05",
     "total_observaciones": 117,
@@ -189,7 +189,7 @@
   "Antuco": {
     "nivel": "amarillo",
     "alertas_7d": 0,
-    "alertas_30d": 3,
+    "alertas_30d": 2,
     "max_pixeles_calientes": 293,
     "ultima_fecha_analizada": "2026-12-05",
     "total_observaciones": 125,
@@ -232,7 +232,7 @@
   },
   "Llaima": {
     "nivel": "rojo",
-    "alertas_7d": 3,
+    "alertas_7d": 2,
     "alertas_30d": 5,
     "max_pixeles_calientes": 756,
     "ultima_fecha_analizada": "2026-12-04",
@@ -253,8 +253,8 @@
     "lon": -71.51557
   },
   "Villarrica": {
-    "nivel": "rojo",
-    "alertas_7d": 1,
+    "nivel": "amarillo",
+    "alertas_7d": 0,
     "alertas_30d": 6,
     "max_pixeles_calientes": 780,
     "ultima_fecha_analizada": "2026-12-04",
@@ -298,8 +298,8 @@
   },
   "Carran - Los Venados": {
     "nivel": "rojo",
-    "alertas_7d": 2,
-    "alertas_30d": 6,
+    "alertas_7d": 1,
+    "alertas_30d": 5,
     "max_pixeles_calientes": 504,
     "ultima_fecha_analizada": "2026-12-04",
     "total_observaciones": 88,
@@ -375,7 +375,7 @@
   },
   "Huequi": {
     "nivel": "rojo",
-    "alertas_7d": 3,
+    "alertas_7d": 2,
     "alertas_30d": 8,
     "max_pixeles_calientes": 114,
     "ultima_fecha_analizada": "2026-12-05",
@@ -462,9 +462,9 @@
     "lon": -73.16908
   },
   "Hudson": {
-    "nivel": "amarillo",
+    "nivel": "verde",
     "alertas_7d": 0,
-    "alertas_30d": 1,
+    "alertas_30d": 0,
     "max_pixeles_calientes": 95,
     "ultima_fecha_analizada": "2026-12-05",
     "total_observaciones": 48,
