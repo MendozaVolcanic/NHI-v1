@@ -29,7 +29,7 @@
     "bg_std_swir": 0.089552,
     "alerta": false,
     "fecha": "2026-12-03",
-    "satelite": "Sentinel-2B",
+    "satelite": "sentinel-2b",
     "cloud_cover": 0.063898,
     "sensor": "Sentinel-2"
   },
@@ -46,7 +46,7 @@
     "bg_std_swir": 0.096297,
     "alerta": false,
     "fecha": "2026-11-30",
-    "satelite": "Sentinel-2B",
+    "satelite": "sentinel-2b",
     "cloud_cover": 12.57059,
     "sensor": "Sentinel-2"
   },
