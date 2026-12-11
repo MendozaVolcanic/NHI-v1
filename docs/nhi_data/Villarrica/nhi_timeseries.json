@@ -1,5 +1,23 @@
 [
   {
+    "pixeles_validos": 159985,
+    "pixeles_calientes": 3,
+    "fraccion_caliente": 1.9e-05,
+    "max_nhiswir": 0.328871,
+    "max_nhiswnir": 0.062355,
+    "swir2_total": 2.5987,
+    "thresh_swir": -0.000136,
+    "thresh_swnir": -0.079101,
+    "bg_median_swir": -0.119981,
+    "bg_std_swir": 0.039949,
+    "alerta": true,
+    "fecha": "2026-12-10",
+    "satelite": "sentinel-2b",
+    "cloud_cover": 78.276294,
+    "sensor": "Sentinel-2",
+    "hotspot_image": "2026-12-10_s2_hotspot.png"
+  },
+  {
     "pixeles_validos": 216,
     "pixeles_calientes": 0,
     "fraccion_caliente": 0.0,
