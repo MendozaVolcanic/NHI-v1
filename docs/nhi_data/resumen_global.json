@@ -2,21 +2,21 @@
   "Taapaca": {
     "nivel": "amarillo",
     "alertas_7d": 0,
-    "alertas_30d": 2,
+    "alertas_30d": 1,
     "max_pixeles_calientes": 109,
-    "ultima_fecha_analizada": "2026-12-06",
-    "total_observaciones": 90,
+    "ultima_fecha_analizada": "2026-12-11",
+    "total_observaciones": 91,
     "zona": "Norte",
     "lat": -18.10922,
     "lon": -69.50584
   },
   "Parinacota": {
     "nivel": "rojo",
-    "alertas_7d": 1,
+    "alertas_7d": 2,
     "alertas_30d": 5,
     "max_pixeles_calientes": 614,
-    "ultima_fecha_analizada": "2026-12-06",
-    "total_observaciones": 93,
+    "ultima_fecha_analizada": "2026-12-11",
+    "total_observaciones": 94,
     "zona": "Norte",
     "lat": -18.17126,
     "lon": -69.14534
@@ -26,8 +26,8 @@
     "alertas_7d": 0,
     "alertas_30d": 1,
     "max_pixeles_calientes": 12,
-    "ultima_fecha_analizada": "2026-12-06",
-    "total_observaciones": 85,
+    "ultima_fecha_analizada": "2026-12-11",
+    "total_observaciones": 86,
     "zona": "Norte",
     "lat": -18.42781,
     "lon": -69.085
@@ -37,8 +37,8 @@
     "alertas_7d": 1,
     "alertas_30d": 3,
     "max_pixeles_calientes": 321,
-    "ultima_fecha_analizada": "2026-12-10",
-    "total_observaciones": 135,
+    "ultima_fecha_analizada": "2026-12-11",
+    "total_observaciones": 136,
     "zona": "Norte",
     "lat": -19.16737,
     "lon": -68.82225
@@ -48,8 +48,8 @@
     "alertas_7d": 0,
     "alertas_30d": 0,
     "max_pixeles_calientes": 310,
-    "ultima_fecha_analizada": "2026-12-08",
-    "total_observaciones": 84,
+    "ultima_fecha_analizada": "2026-12-10",
+    "total_observaciones": 85,
     "zona": "Norte",
     "lat": -20.73329,
     "lon": -68.56041
@@ -66,8 +66,8 @@
     "lon": -68.17941
   },
   "San Pedro": {
-    "nivel": "rojo",
-    "alertas_7d": 1,
+    "nivel": "amarillo",
+    "alertas_7d": 0,
     "alertas_30d": 2,
     "max_pixeles_calientes": 347,
     "ultima_fecha_analizada": "2026-12-10",
@@ -143,9 +143,9 @@
     "lon": -70.7483
   },
   "Tatara-San Pedro": {
-    "nivel": "rojo",
-    "alertas_7d": 1,
-    "alertas_30d": 3,
+    "nivel": "amarillo",
+    "alertas_7d": 0,
+    "alertas_30d": 2,
     "max_pixeles_calientes": 301,
     "ultima_fecha_analizada": "2026-12-10",
     "total_observaciones": 136,
@@ -156,7 +156,7 @@
   "Laguna del Maule": {
     "nivel": "amarillo",
     "alertas_7d": 0,
-    "alertas_30d": 3,
+    "alertas_30d": 2,
     "max_pixeles_calientes": 121,
     "ultima_fecha_analizada": "2026-12-10",
     "total_observaciones": 142,
@@ -209,9 +209,9 @@
     "lon": -71.16836
   },
   "Callaqui": {
-    "nivel": "amarillo",
+    "nivel": "verde",
     "alertas_7d": 0,
-    "alertas_30d": 1,
+    "alertas_30d": 0,
     "max_pixeles_calientes": 562,
     "ultima_fecha_analizada": "2026-12-10",
     "total_observaciones": 133,
@@ -232,7 +232,7 @@
   },
   "Llaima": {
     "nivel": "rojo",
-    "alertas_7d": 2,
+    "alertas_7d": 1,
     "alertas_30d": 6,
     "max_pixeles_calientes": 756,
     "ultima_fecha_analizada": "2026-12-10",
@@ -255,7 +255,7 @@
   "Villarrica": {
     "nivel": "rojo",
     "alertas_7d": 1,
-    "alertas_30d": 7,
+    "alertas_30d": 6,
     "max_pixeles_calientes": 780,
     "ultima_fecha_analizada": "2026-12-10",
     "total_observaciones": 108,
@@ -374,9 +374,9 @@
     "lon": -72.43178
   },
   "Huequi": {
-    "nivel": "rojo",
-    "alertas_7d": 1,
-    "alertas_30d": 6,
+    "nivel": "amarillo",
+    "alertas_7d": 0,
+    "alertas_30d": 5,
     "max_pixeles_calientes": 114,
     "ultima_fecha_analizada": "2026-12-10",
     "total_observaciones": 98,
@@ -409,7 +409,7 @@
   "Corcovado": {
     "nivel": "amarillo",
     "alertas_7d": 0,
-    "alertas_30d": 2,
+    "alertas_30d": 1,
     "max_pixeles_calientes": 156,
     "ultima_fecha_analizada": "2026-12-10",
     "total_observaciones": 84,
@@ -418,9 +418,9 @@
     "lon": -72.78979
   },
   "Melimoyu": {
-    "nivel": "amarillo",
+    "nivel": "verde",
     "alertas_7d": 0,
-    "alertas_30d": 1,
+    "alertas_30d": 0,
     "max_pixeles_calientes": 22,
     "ultima_fecha_analizada": "2026-12-10",
     "total_observaciones": 86,
@@ -433,16 +433,16 @@
     "alertas_7d": 0,
     "alertas_30d": 0,
     "max_pixeles_calientes": 13,
-    "ultima_fecha_analizada": "2026-12-05",
-    "total_observaciones": 70,
+    "ultima_fecha_analizada": "2026-12-10",
+    "total_observaciones": 71,
     "zona": "Austral",
     "lat": -44.69272,
     "lon": -73.07507
   },
   "Cay": {
-    "nivel": "amarillo",
+    "nivel": "verde",
     "alertas_7d": 0,
-    "alertas_30d": 1,
+    "alertas_30d": 0,
     "max_pixeles_calientes": 17,
     "ultima_fecha_analizada": "2026-12-05",
     "total_observaciones": 36,
@@ -451,12 +451,12 @@
     "lon": -72.96318
   },
   "Maca": {
-    "nivel": "amarillo",
+    "nivel": "verde",
     "alertas_7d": 0,
-    "alertas_30d": 1,
+    "alertas_30d": 0,
     "max_pixeles_calientes": 20,
-    "ultima_fecha_analizada": "2026-12-05",
-    "total_observaciones": 72,
+    "ultima_fecha_analizada": "2026-12-10",
+    "total_observaciones": 73,
     "zona": "Austral",
     "lat": -45.1121,
     "lon": -73.16908
