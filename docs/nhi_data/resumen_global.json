@@ -4,19 +4,19 @@
     "alertas_7d": 0,
     "alertas_30d": 1,
     "max_pixeles_calientes": 109,
-    "ultima_fecha_analizada": "2026-12-11",
-    "total_observaciones": 91,
+    "ultima_fecha_analizada": "2026-12-16",
+    "total_observaciones": 92,
     "zona": "Norte",
     "lat": -18.10922,
     "lon": -69.50584
   },
   "Parinacota": {
     "nivel": "rojo",
-    "alertas_7d": 1,
+    "alertas_7d": 2,
     "alertas_30d": 5,
     "max_pixeles_calientes": 614,
-    "ultima_fecha_analizada": "2026-12-11",
-    "total_observaciones": 94,
+    "ultima_fecha_analizada": "2026-12-16",
+    "total_observaciones": 95,
     "zona": "Norte",
     "lat": -18.17126,
     "lon": -69.14534
@@ -26,8 +26,8 @@
     "alertas_7d": 0,
     "alertas_30d": 1,
     "max_pixeles_calientes": 12,
-    "ultima_fecha_analizada": "2026-12-11",
-    "total_observaciones": 86,
+    "ultima_fecha_analizada": "2026-12-16",
+    "total_observaciones": 87,
     "zona": "Norte",
     "lat": -18.42781,
     "lon": -69.085
@@ -37,8 +37,8 @@
     "alertas_7d": 0,
     "alertas_30d": 3,
     "max_pixeles_calientes": 321,
-    "ultima_fecha_analizada": "2026-12-13",
-    "total_observaciones": 137,
+    "ultima_fecha_analizada": "2026-12-16",
+    "total_observaciones": 138,
     "zona": "Norte",
     "lat": -19.16737,
     "lon": -68.82225
@@ -115,7 +115,7 @@
     "alertas_30d": 5,
     "max_pixeles_calientes": 167,
     "ultima_fecha_analizada": "2026-12-15",
-    "total_observaciones": 134,
+    "total_observaciones": 135,
     "zona": "Centro",
     "lat": -34.80794,
     "lon": -70.34917
@@ -220,12 +220,12 @@
     "lon": -71.46113
   },
   "Lonquimay": {
-    "nivel": "amarillo",
-    "alertas_7d": 0,
-    "alertas_30d": 1,
+    "nivel": "rojo",
+    "alertas_7d": 1,
+    "alertas_30d": 2,
     "max_pixeles_calientes": 349,
     "ultima_fecha_analizada": "2026-12-15",
-    "total_observaciones": 113,
+    "total_observaciones": 114,
     "zona": "Sur",
     "lat": -38.38216,
     "lon": -71.5853
@@ -236,7 +236,7 @@
     "alertas_30d": 7,
     "max_pixeles_calientes": 756,
     "ultima_fecha_analizada": "2026-12-15",
-    "total_observaciones": 106,
+    "total_observaciones": 107,
     "zona": "Sur",
     "lat": -38.71238,
     "lon": -71.73447
@@ -247,7 +247,7 @@
     "alertas_30d": 0,
     "max_pixeles_calientes": 1,
     "ultima_fecha_analizada": "2026-12-15",
-    "total_observaciones": 107,
+    "total_observaciones": 108,
     "zona": "Sur",
     "lat": -38.98103,
     "lon": -71.51557
@@ -258,7 +258,7 @@
     "alertas_30d": 5,
     "max_pixeles_calientes": 780,
     "ultima_fecha_analizada": "2026-12-15",
-    "total_observaciones": 109,
+    "total_observaciones": 110,
     "zona": "Sur",
     "lat": -39.42052,
     "lon": -71.93939
@@ -269,7 +269,7 @@
     "alertas_30d": 0,
     "max_pixeles_calientes": 76,
     "ultima_fecha_analizada": "2026-12-15",
-    "total_observaciones": 109,
+    "total_observaciones": 110,
     "zona": "Sur",
     "lat": -39.5315,
     "lon": -71.70337
@@ -280,7 +280,7 @@
     "alertas_30d": 0,
     "max_pixeles_calientes": 1,
     "ultima_fecha_analizada": "2026-12-15",
-    "total_observaciones": 110,
+    "total_observaciones": 111,
     "zona": "Sur",
     "lat": -39.62762,
     "lon": -71.47923

@@ -17,6 +17,24 @@
     "sensor": "Sentinel-2"
   },
   {
+    "pixeles_validos": 159009,
+    "pixeles_calientes": 2,
+    "fraccion_caliente": 1.3e-05,
+    "max_nhiswir": 0.065554,
+    "max_nhiswnir": 0.402064,
+    "swir2_total": 0.1314,
+    "thresh_swir": 0.052758,
+    "thresh_swnir": -0.151978,
+    "bg_median_swir": -0.039589,
+    "bg_std_swir": 0.030782,
+    "alerta": true,
+    "fecha": "2026-12-13",
+    "satelite": "landsat-9",
+    "cloud_cover": 69.39,
+    "sensor": "Landsat",
+    "hotspot_image": "2026-12-13_ls_hotspot.png"
+  },
+  {
     "pixeles_validos": 160000,
     "pixeles_calientes": 0,
     "fraccion_caliente": 0.0,
