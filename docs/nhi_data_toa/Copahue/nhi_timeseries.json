@@ -1,6 +1,6 @@
 [
   {
-    "pixeles_validos": 31413,
+    "pixeles_validos": 21089,
     "pixeles_calientes": 0,
     "pixeles_cond_a": 0,
     "pixeles_cond_b": 0,
@@ -14,8 +14,8 @@
     "fecha": "2026-12-18",
     "sensor": "Sentinel-2",
     "fuente": "S2 L1C TOA radiance (Element84) — algoritmo NHI Tool exacto",
-    "cloud_cover": 8.78003860757872,
-    "sun_elevation": 63.303753707008696,
+    "cloud_cover": 33.3957717459464,
+    "sun_elevation": 62.4981858841386,
     "pixel_area_m2": 400.0,
     "pixel_size_m": 20.0
   },
