@@ -443,9 +443,9 @@
     "nivel": "verde",
     "alertas_7d": 0,
     "alertas_30d": 0,
-    "max_pixeles_calientes": 17,
-    "ultima_fecha_analizada": "2026-12-05",
-    "total_observaciones": 36,
+    "max_pixeles_calientes": 0,
+    "ultima_fecha_analizada": null,
+    "total_observaciones": 0,
     "zona": "Austral",
     "lat": -45.07068,
     "lon": -72.96318
