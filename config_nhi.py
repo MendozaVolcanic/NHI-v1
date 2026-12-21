@@ -16,14 +16,24 @@ from math import cos, radians
 # ============================================
 # CONFIGURACION GENERAL
 # ============================================
-# Umbral de nube del TILE completo para la busqueda STAC.
-# Subido 50->80 (2026-06): cloud<=50 descartaba escenas con el CRATER despejado
-# pero el tile parcialmente nublado. Medido: Villarrica perdia 46%, Hudson 81%.
-# El algoritmo NHI ya rechaza nubes (test b703<90/70) -> procesarlas es seguro,
-# solo cuesta computo. 80 recupera la mayoria sin procesar tiles 100% nublados.
-# MEJORA FUTURA: cloud-mask por AOI (leer SCL, medir nubes solo en el buffer)
-# recuperaria TODO sin desperdiciar computo en escenas con crater tapado.
-MAX_CLOUD_COVER = 80
+# ---- Nubosidad: prefiltro barato de tile + decision real sobre el AOI ----
+#
+# MAX_CLOUD_COVER es solo un PRE-FILTRO sobre el metadato del tile completo
+# (~110x110 km) en la busqueda STAC. Es una escala equivocada por dos ordenes de
+# magnitud respecto del AOI real (Villarrica: circulo de 1.5 km de radio).
+# Medido sobre 64 escenas de Villarrica (2026-04/06): nubosidad media del tile
+# 46.9% vs 32.3% del AOI; hubo escenas con tile 87% y crater 0% despejado.
+# Por eso se relaja a 98: solo descarta el tile integramente tapado, donde ni
+# vale la pena leer el SCL.
+# (Historico: 50 -> 80 en 2026-06, -> 98 en 2026-08 al llegar la mascara por AOI.)
+MAX_CLOUD_COVER = 98
+
+# MAX_AOI_CLOUD_COVER es la decision REAL: fraccion de nube medida con el SCL
+# del L2A pareado, dentro del buffer circular del volcan (ver nhi_cloud_mask.py).
+# Por encima de esto el crater se considera no observable y la escena se salta.
+# 85 deja pasar escenas parcialmente nubladas (el algoritmo NHI ya rechaza nube
+# con sus tests de b703) y solo corta las que estan practicamente tapadas.
+MAX_AOI_CLOUD_COVER = 85
 DIAS_ATRAS = 60             # Ventana de busqueda por defecto
 IMAGE_SIZE = 400            # Pixeles (no necesitamos resolucion visual alta)
 HOTSPOT_IMAGE_SIZE = 200    # Pixeles para mapas PNG de hotspots

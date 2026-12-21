@@ -1,3 +1,30 @@
+# ════════════════════════════════════════════════════════════════════
+# FICHA SDA · nhi_analyzer_toa.py · SDA: NHI-v1 (NHI-Tool) · ID: NHI-V1-TOA
+# Objetivo      : Detectar anomalias termicas en crateres volcanicos chilenos con
+#                 Sentinel-2, como insumo de apoyo a la alerta volcanica.
+# Logica        : Un pixel con lava o gas caliente emite mas en SWIR (2.2 um) que
+#                 en SWIR corto (1.6 um) y que en NIR. Se calculan razones
+#                 normalizadas entre esas bandas y se marca caliente el pixel que
+#                 cruza umbrales fijos, dentro de un circulo centrado en el crater.
+# Modelo/metodo : Reglas deterministicas con umbrales fijos (replica exacta del
+#                 NHI Tool de Genzano en GEE). NO es machine learning.
+# Datos entrada : Sentinel-2 L1C radiancia TOA (Copernicus/ESA via STAC Element84)
+#                 y banda SCL del L2A pareado para nubosidad.
+#                 SIN datos personales.
+# Variables     : umbrales NHI_SWIR>0, NHI_SWNIR>0, b2200>2, b800>10, b703<90/<70,
+#                 TEST_missreg>-0.6/-0.3, b1600>=70 (extreme); buffer_km por volcan;
+#                 MAX_AOI_CLOUD_COVER (observabilidad del crater).
+# Limitaciones  : Solo detecta de dia y con crater despejado. Nubes y cirrus fino
+#                 atenuan el SWIR y pueden ocultar una anomalia real (falso
+#                 negativo); se mitiga registrando aoi_cloud_pct por fecha para
+#                 distinguir "no observado" de "sin anomalia". Nieve y suelo
+#                 iluminado pueden generar comision, acotada por el test b703.
+#                 Saturacion del sensor limita el techo de la medicion (cond.
+#                 EXTREME). Resolucion 20 m: anomalias sub-pixel se subestiman.
+# Refs/datos    : Marchese et al. 2019, doi:10.3390/rs11232876 (algoritmo NHI).
+#                 Genzano et al., NHI Tool GEE (users/nicogenzano/...nhi-v1.5).
+#                 Qiu, Zhu & He 2019, doi:10.1016/j.rse.2019.05.024 (nubes).
+# ════════════════════════════════════════════════════════════════════
 """
 NHI Analyzer TOA — Replica del NHI Tool de Genzano (GEE) para Sentinel-2 L1C.
 
@@ -42,9 +69,10 @@ from rasterio.warp import transform_bounds
 from PIL import Image as PILImage
 
 from config_nhi import (
-    VOLCANES, MAX_CLOUD_COVER, IMAGE_SIZE, HOTSPOT_IMAGE_SIZE,
+    VOLCANES, MAX_CLOUD_COVER, MAX_AOI_CLOUD_COVER, IMAGE_SIZE, HOTSPOT_IMAGE_SIZE,
     get_bbox, get_active_volcanoes,
 )
+from nhi_cloud_mask import l2a_id_from_l1c, fraccion_nube_aoi
 from nhi_landsat_reader import procesar_volcan_landsat, landsat_available
 import m2m_client
 
@@ -55,6 +83,7 @@ os.environ.setdefault("GDAL_DISABLE_READDIR_ON_OPEN", "EMPTY_DIR")
 
 EARTHSEARCH_URL = "https://earth-search.aws.element84.com/v1"
 S2_L1C_COLLECTION = "sentinel-2-l1c"
+S2_L2A_COLLECTION = "sentinel-2-l2a"   # solo para la banda SCL (mascara de nubes)
 
 # Element84 nombres de assets para S2 L1C
 S2_ASSETS = {
@@ -294,6 +323,55 @@ def generar_mapa_hotspot_toa(b2200_r, mask_a, mask_b, mask_extreme, nombre, fech
         return None
 
 
+def indexar_l2a(catalog, bbox, fi, ff):
+    """
+    Trae los items L2A de la ventana y los indexa por su ID.
+
+    POR QUE una sola busqueda y no una por escena: hacer un search STAC por cada
+    item L1C multiplicaria las llamadas de red por el numero de escenas. Una
+    busqueda por volcan cuesta lo mismo que la de L1C y se resuelve en memoria.
+
+    Retorna dict {id_l2a: item}. Si la busqueda falla devuelve {} y el pipeline
+    sigue sin mascara (degradacion suave: mejor medir de menos que caerse).
+    """
+    try:
+        search = catalog.search(
+            collections=[S2_L2A_COLLECTION], bbox=bbox,
+            datetime=f"{fi.strftime('%Y-%m-%d')}/{ff.strftime('%Y-%m-%d')}",
+            sortby="-properties.datetime",
+        )
+        return {it.id: it for it in search.items()}
+    except Exception as e:
+        log.warning(f"  no se pudo indexar L2A para mascara de nubes: {e}")
+        return {}
+
+
+def medir_nube_aoi(l2a_index, item_l1c, lat, lon, buffer_km, shape_esperado):
+    """
+    Fraccion de nube (0-100) dentro del buffer del volcan, o None si no se pudo medir.
+
+    Lee la banda SCL del L2A pareado en la MISMA ventana geografica que las
+    bandas NHI. El SCL es nativo a 20 m, igual que B5/B8A/B11/B12, asi que la
+    grilla coincide sin resamplear.
+    """
+    l2a_id = l2a_id_from_l1c(item_l1c.id)
+    if l2a_id is None:
+        return None
+    item_l2a = l2a_index.get(l2a_id)
+    if item_l2a is None or "scl" not in item_l2a.assets:
+        return None
+    try:
+        scl, tr, crs = leer_banda_nativa(item_l2a.assets["scl"].href, lat, lon, buffer_km)
+    except Exception as e:
+        log.warning(f"  no se pudo leer SCL de {l2a_id}: {e}")
+        return None
+    if scl.shape != shape_esperado:
+        log.warning(f"  SCL shape {scl.shape} != bandas {shape_esperado}; se omite mascara")
+        return None
+    cm = _circular_mask_geo(scl.shape, tr, crs, lat, lon, buffer_km)
+    return fraccion_nube_aoi(scl, cm)
+
+
 def procesar_volcan_toa(catalog, nombre, datos, fi, ff):
     lat, lon = datos["lat"], datos["lon"]
     buffer_km = datos.get("buffer_km", 3.0)
@@ -307,6 +385,7 @@ def procesar_volcan_toa(catalog, nombre, datos, fi, ff):
     )
     items = list(search.items())
     log.info(f"  {len(items)} escenas S2 L1C")
+    l2a_index = indexar_l2a(catalog, bbox, fi, ff)
 
     resultados = []
     fechas_procesadas = set()
@@ -335,6 +414,15 @@ def procesar_volcan_toa(catalog, nombre, datos, fi, ff):
             log.warning(f"  {fecha}: shapes distintos (bilinear podria forzar)")
             continue
 
+        # POR QUE aca y no antes de leer las bandas: necesitamos el shape de las
+        # bandas NHI para validar que la grilla del SCL coincide. El costo es una
+        # lectura extra de ventana pequena por escena.
+        aoi_cloud = medir_nube_aoi(l2a_index, item, lat, lon, buffer_km, b703.shape)
+        if aoi_cloud is not None and aoi_cloud > MAX_AOI_CLOUD_COVER:
+            log.info(f"    {fecha}: crater tapado ({aoi_cloud:.0f}% nube en AOI) -> saltada")
+            fechas_procesadas.add(fecha)
+            continue
+
         circular_mask = _circular_mask_geo(b703.shape, tr, src_crs, lat, lon, buffer_km)
         stats = calcular_nhi_toa(b703, b800, b1600, b2200, sun_elev, refl_conv, circular_mask)
 
@@ -357,6 +445,10 @@ def procesar_volcan_toa(catalog, nombre, datos, fi, ff):
         stats["sensor"] = "Sentinel-2"
         stats["fuente"] = "S2 L1C TOA radiance (Element84) — algoritmo NHI Tool exacto"
         stats["cloud_cover"] = item.properties.get("eo:cloud_cover")
+        # POR QUE se registra siempre, incluso cuando no hay anomalia: sin este
+        # dato, una escena con el crater tapado y un volcan en calma producen el
+        # mismo 0 y se confunde "no se pudo observar" con "no hay anomalia".
+        stats["aoi_cloud_pct"] = round(aoi_cloud, 1) if aoi_cloud is not None else None
         stats["sun_elevation"] = sun_elev
         # Pixel area nativo (20m x 20m = 400 m2 para bandas SWIR de S2)
         px_size_m = abs(tr[0])
