@@ -15,6 +15,7 @@
     "sensor": "Sentinel-2",
     "fuente": "S2 L1C TOA radiance (Element84) — algoritmo NHI Tool exacto",
     "cloud_cover": 59.4118964436083,
+    "aoi_cloud_pct": 0.0,
     "sun_elevation": 23.9716294273245,
     "pixel_area_m2": 400.0,
     "pixel_size_m": 20.0
@@ -35,6 +36,7 @@
     "sensor": "Sentinel-2",
     "fuente": "S2 L1C TOA radiance (Element84) — algoritmo NHI Tool exacto",
     "cloud_cover": 3.36038699274389,
+    "aoi_cloud_pct": 0.0,
     "sun_elevation": 22.552894546357294,
     "pixel_area_m2": 400.0,
     "pixel_size_m": 20.0
@@ -76,6 +78,7 @@
     "sensor": "Sentinel-2",
     "fuente": "S2 L1C TOA radiance (Element84) — algoritmo NHI Tool exacto",
     "cloud_cover": 4.51148138194631,
+    "aoi_cloud_pct": 0.0,
     "sun_elevation": 21.900706330068402,
     "pixel_area_m2": 400.0,
     "pixel_size_m": 20.0
@@ -96,6 +99,7 @@
     "sensor": "Sentinel-2",
     "fuente": "S2 L1C TOA radiance (Element84) — algoritmo NHI Tool exacto",
     "cloud_cover": 3.72089342769268,
+    "aoi_cloud_pct": 0.4,
     "sun_elevation": 21.767852279942502,
     "pixel_area_m2": 400.0,
     "pixel_size_m": 20.0
@@ -116,6 +120,7 @@
     "sensor": "Sentinel-2",
     "fuente": "S2 L1C TOA radiance (Element84) — algoritmo NHI Tool exacto",
     "cloud_cover": 73.7591628403083,
+    "aoi_cloud_pct": 37.3,
     "sun_elevation": 20.6922611867637,
     "pixel_area_m2": 400.0,
     "pixel_size_m": 20.0
@@ -136,6 +141,7 @@
     "sensor": "Sentinel-2",
     "fuente": "S2 L1C TOA radiance (Element84) — algoritmo NHI Tool exacto",
     "cloud_cover": 51.5553436396116,
+    "aoi_cloud_pct": 0.2,
     "sun_elevation": 20.6484783597961,
     "pixel_area_m2": 400.0,
     "pixel_size_m": 20.0
@@ -177,6 +183,7 @@
     "sensor": "Sentinel-2",
     "fuente": "S2 L1C TOA radiance (Element84) — algoritmo NHI Tool exacto",
     "cloud_cover": 11.0873719728866,
+    "aoi_cloud_pct": 0.0,
     "sun_elevation": 21.802885735566093,
     "pixel_area_m2": 400.0,
     "pixel_size_m": 20.0
@@ -197,6 +204,7 @@
     "sensor": "Sentinel-2",
     "fuente": "S2 L1C TOA radiance (Element84) — algoritmo NHI Tool exacto",
     "cloud_cover": 3.94648989220341,
+    "aoi_cloud_pct": 0.0,
     "sun_elevation": 22.006194534860498,
     "pixel_area_m2": 400.0,
     "pixel_size_m": 20.0
@@ -217,6 +225,7 @@
     "sensor": "Sentinel-2",
     "fuente": "S2 L1C TOA radiance (Element84) — algoritmo NHI Tool exacto",
     "cloud_cover": 17.5262051121948,
+    "aoi_cloud_pct": 0.0,
     "sun_elevation": 21.293502819499395,
     "pixel_area_m2": 400.0,
     "pixel_size_m": 20.0
@@ -237,6 +246,7 @@
     "sensor": "Sentinel-2",
     "fuente": "S2 L1C TOA radiance (Element84) — algoritmo NHI Tool exacto",
     "cloud_cover": 4.31466028876098,
+    "aoi_cloud_pct": 0.0,
     "sun_elevation": 21.452463495409404,
     "pixel_area_m2": 400.0,
     "pixel_size_m": 20.0
@@ -257,6 +267,7 @@
     "sensor": "Sentinel-2",
     "fuente": "S2 L1C TOA radiance (Element84) — algoritmo NHI Tool exacto",
     "cloud_cover": 22.3737995412891,
+    "aoi_cloud_pct": 3.7,
     "sun_elevation": 22.005558561704703,
     "pixel_area_m2": 400.0,
     "pixel_size_m": 20.0
@@ -277,6 +288,7 @@
     "sensor": "Sentinel-2",
     "fuente": "S2 L1C TOA radiance (Element84) — algoritmo NHI Tool exacto",
     "cloud_cover": 72.5961957657738,
+    "aoi_cloud_pct": 82.1,
     "sun_elevation": 23.214812264184403,
     "pixel_area_m2": 400.0,
     "pixel_size_m": 20.0
@@ -297,6 +309,7 @@
     "sensor": "Sentinel-2",
     "fuente": "S2 L1C TOA radiance (Element84) — algoritmo NHI Tool exacto",
     "cloud_cover": 54.0127689761173,
+    "aoi_cloud_pct": 0.0,
     "sun_elevation": 22.697124705026297,
     "pixel_area_m2": 400.0,
     "pixel_size_m": 20.0
@@ -317,6 +330,7 @@
     "sensor": "Sentinel-2",
     "fuente": "S2 L1C TOA radiance (Element84) — algoritmo NHI Tool exacto",
     "cloud_cover": 70.6574098957867,
+    "aoi_cloud_pct": 0.2,
     "sun_elevation": 24.497289248379502,
     "pixel_area_m2": 400.0,
     "pixel_size_m": 20.0
@@ -338,6 +352,7 @@
     "sensor": "Sentinel-2",
     "fuente": "S2 L1C TOA radiance (Element84) — algoritmo NHI Tool exacto",
     "cloud_cover": 12.181462569799,
+    "aoi_cloud_pct": 0.0,
     "sun_elevation": 24.832221617810006,
     "pixel_area_m2": 400.0,
     "pixel_size_m": 20.0
@@ -358,6 +373,7 @@
     "sensor": "Sentinel-2",
     "fuente": "S2 L1C TOA radiance (Element84) — algoritmo NHI Tool exacto",
     "cloud_cover": 0.704838028478636,
+    "aoi_cloud_pct": 0.0,
     "sun_elevation": 24.088477180900497,
     "pixel_area_m2": 400.0,
     "pixel_size_m": 20.0
@@ -378,6 +394,7 @@
     "sensor": "Sentinel-2",
     "fuente": "S2 L1C TOA radiance (Element84) — algoritmo NHI Tool exacto",
     "cloud_cover": 0,
+    "aoi_cloud_pct": 0.0,
     "sun_elevation": 24.445781812235197,
     "pixel_area_m2": 400.0,
     "pixel_size_m": 20.0
@@ -399,6 +416,7 @@
     "sensor": "Sentinel-2",
     "fuente": "S2 L1C TOA radiance (Element84) — algoritmo NHI Tool exacto",
     "cloud_cover": 1.1560512407059,
+    "aoi_cloud_pct": 0.0,
     "sun_elevation": 25.8144846052068,
     "pixel_area_m2": 400.0,
     "pixel_size_m": 20.0
@@ -419,6 +437,7 @@
     "sensor": "Sentinel-2",
     "fuente": "S2 L1C TOA radiance (Element84) — algoritmo NHI Tool exacto",
     "cloud_cover": 4.06095157901469,
+    "aoi_cloud_pct": 0.0,
     "sun_elevation": 25.476709438435904,
     "pixel_area_m2": 400.0,
     "pixel_size_m": 20.0
@@ -439,6 +458,7 @@
     "sensor": "Sentinel-2",
     "fuente": "S2 L1C TOA radiance (Element84) — algoritmo NHI Tool exacto",
     "cloud_cover": 56.9995819522828,
+    "aoi_cloud_pct": 0.4,
     "sun_elevation": 26.909021596460803,
     "pixel_area_m2": 400.0,
     "pixel_size_m": 20.0
@@ -459,6 +479,7 @@
     "sensor": "Sentinel-2",
     "fuente": "S2 L1C TOA radiance (Element84) — algoritmo NHI Tool exacto",
     "cloud_cover": 0.338574791690758,
+    "aoi_cloud_pct": 0.0,
     "sun_elevation": 26.6103931596439,
     "pixel_area_m2": 400.0,
     "pixel_size_m": 20.0
@@ -479,6 +500,7 @@
     "sensor": "Sentinel-2",
     "fuente": "S2 L1C TOA radiance (Element84) — algoritmo NHI Tool exacto",
     "cloud_cover": 65.8864104631372,
+    "aoi_cloud_pct": 73.5,
     "sun_elevation": 28.083873905117798,
     "pixel_area_m2": 400.0,
     "pixel_size_m": 20.0
