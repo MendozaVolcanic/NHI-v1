@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Claude Code (config local, no versionar)
+.claude/
+
+# Documentacion: PDFs de papers (pesados, no redistribuibles).
+# El texto extraido a .md SI se versiona: es liviano y sirve para consulta.
+Documentacion/*.pdf
+
+# Credenciales
+.env
+*.key
+
+# SO
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Texto completo de un articulo de acceso cerrado (Qiu et al. 2019, RSE):
+# no redistribuible en un repo publico. Queda solo en disco.
+Documentacion/Qiu2019_Fmask4.0.md
