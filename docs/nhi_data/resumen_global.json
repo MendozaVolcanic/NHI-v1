@@ -59,8 +59,8 @@
     "alertas_7d": 0,
     "alertas_30d": 0,
     "max_pixeles_calientes": 43,
-    "ultima_fecha_analizada": "2026-12-18",
-    "total_observaciones": 93,
+    "ultima_fecha_analizada": "2026-12-20",
+    "total_observaciones": 94,
     "zona": "Norte",
     "lat": -21.30685,
     "lon": -68.17941
@@ -70,8 +70,8 @@
     "alertas_7d": 0,
     "alertas_30d": 1,
     "max_pixeles_calientes": 347,
-    "ultima_fecha_analizada": "2026-12-18",
-    "total_observaciones": 95,
+    "ultima_fecha_analizada": "2026-12-20",
+    "total_observaciones": 96,
     "zona": "Norte",
     "lat": -21.88485,
     "lon": -68.40706
@@ -81,8 +81,8 @@
     "alertas_7d": 0,
     "alertas_30d": 0,
     "max_pixeles_calientes": 134,
-    "ultima_fecha_analizada": "2026-12-18",
-    "total_observaciones": 95,
+    "ultima_fecha_analizada": "2026-12-20",
+    "total_observaciones": 96,
     "zona": "Norte",
     "lat": -23.36726,
     "lon": -67.73611
@@ -110,8 +110,8 @@
     "lon": -69.89732
   },
   "Tinguiririca": {
-    "nivel": "rojo",
-    "alertas_7d": 1,
+    "nivel": "amarillo",
+    "alertas_7d": 0,
     "alertas_30d": 4,
     "max_pixeles_calientes": 167,
     "ultima_fecha_analizada": "2026-12-18",
@@ -180,8 +180,8 @@
     "alertas_7d": 1,
     "alertas_30d": 6,
     "max_pixeles_calientes": 259,
-    "ultima_fecha_analizada": "2026-12-18",
-    "total_observaciones": 121,
+    "ultima_fecha_analizada": "2026-12-20",
+    "total_observaciones": 122,
     "zona": "Centro",
     "lat": -36.863,
     "lon": -71.377
@@ -231,8 +231,8 @@
     "lon": -71.5853
   },
   "Llaima": {
-    "nivel": "rojo",
-    "alertas_7d": 1,
+    "nivel": "amarillo",
+    "alertas_7d": 0,
     "alertas_30d": 7,
     "max_pixeles_calientes": 756,
     "ultima_fecha_analizada": "2026-12-20",
@@ -352,23 +352,23 @@
     "lon": -72.60399
   },
   "Yate": {
-    "nivel": "verde",
-    "alertas_7d": 0,
-    "alertas_30d": 0,
-    "max_pixeles_calientes": 10,
-    "ultima_fecha_analizada": "2026-12-15",
-    "total_observaciones": 90,
+    "nivel": "rojo",
+    "alertas_7d": 1,
+    "alertas_30d": 1,
+    "max_pixeles_calientes": 18,
+    "ultima_fecha_analizada": "2026-12-20",
+    "total_observaciones": 91,
     "zona": "Austral",
     "lat": -41.7775,
     "lon": -72.38678
   },
   "Hornopiren": {
-    "nivel": "rojo",
-    "alertas_7d": 1,
+    "nivel": "amarillo",
+    "alertas_7d": 0,
     "alertas_30d": 2,
     "max_pixeles_calientes": 709,
-    "ultima_fecha_analizada": "2026-12-15",
-    "total_observaciones": 90,
+    "ultima_fecha_analizada": "2026-12-20",
+    "total_observaciones": 91,
     "zona": "Austral",
     "lat": -41.88132,
     "lon": -72.43178
@@ -433,8 +433,8 @@
     "alertas_7d": 0,
     "alertas_30d": 0,
     "max_pixeles_calientes": 13,
-    "ultima_fecha_analizada": "2026-12-10",
-    "total_observaciones": 71,
+    "ultima_fecha_analizada": "2026-12-20",
+    "total_observaciones": 72,
     "zona": "Austral",
     "lat": -44.69272,
     "lon": -73.07507
@@ -455,8 +455,8 @@
     "alertas_7d": 0,
     "alertas_30d": 0,
     "max_pixeles_calientes": 20,
-    "ultima_fecha_analizada": "2026-12-17",
-    "total_observaciones": 74,
+    "ultima_fecha_analizada": "2026-12-20",
+    "total_observaciones": 75,
     "zona": "Austral",
     "lat": -45.1121,
     "lon": -73.16908
