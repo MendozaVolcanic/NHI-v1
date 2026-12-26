@@ -1,6 +1,27 @@
 [
   {
     "pixeles_validos": 96191,
+    "pixeles_calientes": 5,
+    "pixeles_cond_a": 5,
+    "pixeles_cond_b": 0,
+    "pixeles_extreme": 0,
+    "max_nhiswir": 0.227306,
+    "max_nhiswnir": -0.508151,
+    "max_b2200_radiance": 11.3033,
+    "sum_b1600_radiance": 41.0567,
+    "sum_b2200_radiance": 53.8269,
+    "alerta": true,
+    "hotspot_image": "2026-12-26_s2_hotspot.png",
+    "fecha": "2026-12-26",
+    "sensor": "Sentinel-2",
+    "fuente": "S2 L1C TOA radiance (Element84) — algoritmo NHI Tool exacto",
+    "cloud_cover": 17.1406462871257,
+    "sun_elevation": 67.3088783551585,
+    "pixel_area_m2": 400.0,
+    "pixel_size_m": 20.0
+  },
+  {
+    "pixeles_validos": 96191,
     "pixeles_calientes": 0,
     "pixeles_cond_a": 0,
     "pixeles_cond_b": 0,
