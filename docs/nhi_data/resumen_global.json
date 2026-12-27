@@ -1,11 +1,11 @@
 {
   "Taapaca": {
     "nivel": "rojo",
-    "alertas_7d": 2,
+    "alertas_7d": 3,
     "alertas_30d": 3,
     "max_pixeles_calientes": 109,
-    "ultima_fecha_analizada": "2026-12-23",
-    "total_observaciones": 95,
+    "ultima_fecha_analizada": "2026-12-26",
+    "total_observaciones": 96,
     "zona": "Norte",
     "lat": -18.10922,
     "lon": -69.50584
@@ -13,32 +13,32 @@
   "Parinacota": {
     "nivel": "amarillo",
     "alertas_7d": 0,
-    "alertas_30d": 4,
+    "alertas_30d": 3,
     "max_pixeles_calientes": 614,
-    "ultima_fecha_analizada": "2026-12-23",
-    "total_observaciones": 97,
+    "ultima_fecha_analizada": "2026-12-26",
+    "total_observaciones": 98,
     "zona": "Norte",
     "lat": -18.17126,
     "lon": -69.14534
   },
   "Guallatiri": {
-    "nivel": "amarillo",
+    "nivel": "verde",
     "alertas_7d": 0,
-    "alertas_30d": 1,
+    "alertas_30d": 0,
     "max_pixeles_calientes": 12,
-    "ultima_fecha_analizada": "2026-12-23",
-    "total_observaciones": 89,
+    "ultima_fecha_analizada": "2026-12-26",
+    "total_observaciones": 90,
     "zona": "Norte",
     "lat": -18.42781,
     "lon": -69.085
   },
   "Isluga": {
-    "nivel": "amarillo",
-    "alertas_7d": 0,
+    "nivel": "rojo",
+    "alertas_7d": 1,
     "alertas_30d": 3,
     "max_pixeles_calientes": 321,
-    "ultima_fecha_analizada": "2026-12-23",
-    "total_observaciones": 141,
+    "ultima_fecha_analizada": "2026-12-26",
+    "total_observaciones": 142,
     "zona": "Norte",
     "lat": -19.16737,
     "lon": -68.82225
