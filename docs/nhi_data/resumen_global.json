@@ -112,7 +112,7 @@
   "Tinguiririca": {
     "nivel": "amarillo",
     "alertas_7d": 0,
-    "alertas_30d": 2,
+    "alertas_30d": 1,
     "max_pixeles_calientes": 167,
     "ultima_fecha_analizada": "2026-12-25",
     "total_observaciones": 137,
@@ -178,7 +178,7 @@
   "Nevados de Chillan": {
     "nivel": "amarillo",
     "alertas_7d": 0,
-    "alertas_30d": 4,
+    "alertas_30d": 3,
     "max_pixeles_calientes": 259,
     "ultima_fecha_analizada": "2026-12-20",
     "total_observaciones": 122,
@@ -255,7 +255,7 @@
   "Villarrica": {
     "nivel": "amarillo",
     "alertas_7d": 0,
-    "alertas_30d": 4,
+    "alertas_30d": 3,
     "max_pixeles_calientes": 780,
     "ultima_fecha_analizada": "2026-12-20",
     "total_observaciones": 112,
@@ -330,8 +330,8 @@
     "lon": -72.15114
   },
   "Osorno": {
-    "nivel": "rojo",
-    "alertas_7d": 1,
+    "nivel": "amarillo",
+    "alertas_7d": 0,
     "alertas_30d": 1,
     "max_pixeles_calientes": 698,
     "ultima_fecha_analizada": "2026-12-25",
@@ -352,8 +352,8 @@
     "lon": -72.60399
   },
   "Yate": {
-    "nivel": "rojo",
-    "alertas_7d": 1,
+    "nivel": "amarillo",
+    "alertas_7d": 0,
     "alertas_30d": 1,
     "max_pixeles_calientes": 18,
     "ultima_fecha_analizada": "2026-12-20",
@@ -376,7 +376,7 @@
   "Huequi": {
     "nivel": "amarillo",
     "alertas_7d": 0,
-    "alertas_30d": 4,
+    "alertas_30d": 3,
     "max_pixeles_calientes": 114,
     "ultima_fecha_analizada": "2026-12-20",
     "total_observaciones": 101,
