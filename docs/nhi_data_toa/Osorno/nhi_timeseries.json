@@ -14,8 +14,8 @@
     "fecha": "2026-12-30",
     "sensor": "Sentinel-2",
     "fuente": "S2 L1C TOA radiance (Element84) — algoritmo NHI Tool exacto",
-    "cloud_cover": 3.41122408324011,
-    "sun_elevation": 57.2990508370361,
+    "cloud_cover": 12.0463734360536,
+    "sun_elevation": 58.9885353295827,
     "pixel_area_m2": 400.0,
     "pixel_size_m": 20.0
   },
